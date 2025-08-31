@@ -1,0 +1,90 @@
+*{
+    box-sizing:border-box
+}
+body{
+    font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;
+    margin:0;
+    background:#3939a7;
+    color:#222
+}
+.container{
+    max-width:980px;
+    margin:24px auto;
+    padding:16px
+}
+.card{
+    background:#8ca90b;
+    border-radius:16px;
+    padding:16px;
+    box-shadow:0 8px 24px rgba(0,0,0,.08);
+    margin-bottom:16px
+}
+.row{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap
+}
+.input{
+    flex:1;
+    padding:10px;
+    border:1px solid black;
+    border-radius:12px
+}
+.btn{
+    padding:10px 14px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer
+}
+.btn.primary{
+    background:#3b82f6;
+    color:#fff
+}
+.btn.ghost{
+    background:#eef2ff
+}
+.badge{
+    display:inline-block;
+    padding:4px 8px;
+    border-radius:999px;
+    background:#eff0f4;
+    margin-right:6px;
+    margin-bottom:6px
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+    gap:12px
+}
+.recipe{
+    border:1px solid #189c84;
+    border-radius:14px;
+    padding:12px;
+    background:#0eae99
+}
+.recipe h4{
+    margin:8px 0
+}
+.small{
+    font-size:.9em;
+    color:#333
+}
+hr{
+    border:none;
+    border-top:1px solid #eee;
+    margin:12px 0
+}
+label{
+    font-size:0.9em;
+    color:#333
+}
+select{
+    padding:8px;
+    border-radius:12px;
+    border:1px solid #ddd;
+    background:white
+}
+/* Extra optional styles if needed */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

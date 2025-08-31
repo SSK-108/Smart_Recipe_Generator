@@ -1,0 +1,660 @@
+[
+  {
+    "id": "r001",
+    "title": "Recipe 1",
+    "ingredients": [
+      "lemon",
+      "basil",
+      "olive oil",
+      "cumin",
+      "spinach",
+      "tomato",
+      "cheese",
+      "tofu",
+      "salt",
+      "garlic"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 605,
+      "protein_g": 35,
+      "fat_g": 26,
+      "carbs_g": 47
+    },
+    "cuisine": "Chinese",
+    "difficulty": "medium",
+    "time": 45,
+    "diet": [
+      "low-carb"
+    ]
+  },
+  {
+    "id": "r002",
+    "title": "Recipe 2",
+    "ingredients": [
+      "pasta",
+      "tomato",
+      "potato",
+      "chili powder",
+      "bell pepper",
+      "cumin",
+      "rice",
+      "mushroom",
+      "egg",
+      "yogurt"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 584,
+      "protein_g": 13,
+      "fat_g": 6,
+      "carbs_g": 69
+    },
+    "cuisine": "Chinese",
+    "difficulty": "easy",
+    "time": 15,
+    "diet": []
+  },
+  {
+    "id": "r003",
+    "title": "Recipe 3",
+    "ingredients": [
+      "tofu",
+      "chili powder",
+      "onion",
+      "flour",
+      "chicken",
+      "rice",
+      "ginger"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 481,
+      "protein_g": 9,
+      "fat_g": 17,
+      "carbs_g": 61
+    },
+    "cuisine": "Mediterranean",
+    "difficulty": "easy",
+    "time": 25,
+    "diet": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r004",
+    "title": "Recipe 4",
+    "ingredients": [
+      "garlic",
+      "beans",
+      "tomato",
+      "onion",
+      "yogurt",
+      "turmeric",
+      "egg",
+      "bell pepper",
+      "chili powder"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 607,
+      "protein_g": 33,
+      "fat_g": 8,
+      "carbs_g": 39
+    },
+    "cuisine": "Thai",
+    "difficulty": "easy",
+    "time": 15,
+    "diet": [
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r005",
+    "title": "Recipe 5",
+    "ingredients": [
+      "lemon",
+      "basil",
+      "pasta",
+      "potato",
+      "pepper",
+      "tomato",
+      "milk",
+      "carrot",
+      "bell pepper"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 246,
+      "protein_g": 14,
+      "fat_g": 7,
+      "carbs_g": 29
+    },
+    "cuisine": "Chinese",
+    "difficulty": "easy",
+    "time": 50,
+    "diet": [
+      "low-carb"
+    ]
+  },
+  {
+    "id": "r006",
+    "title": "Recipe 6",
+    "ingredients": [
+      "butter",
+      "yogurt",
+      "onion",
+      "egg",
+      "potato",
+      "flour",
+      "chili powder"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 594,
+      "protein_g": 21,
+      "fat_g": 12,
+      "carbs_g": 51
+    },
+    "cuisine": "Mexican",
+    "difficulty": "hard",
+    "time": 40,
+    "diet": [
+      "keto"
+    ]
+  },
+  {
+    "id": "r007",
+    "title": "Recipe 7",
+    "ingredients": [
+      "ginger",
+      "cheese",
+      "bell pepper",
+      "carrot",
+      "flour",
+      "butter",
+      "corn",
+      "salt",
+      "tomato"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 233,
+      "protein_g": 32,
+      "fat_g": 20,
+      "carbs_g": 55
+    },
+    "cuisine": "Mexican",
+    "difficulty": "medium",
+    "time": 30,
+    "diet": [
+      "vegetarian"
+    ]
+  },
+  {
+    "id": "r008",
+    "title": "Recipe 8",
+    "ingredients": [
+      "pepper",
+      "cilantro",
+      "corn",
+      "salt",
+      "yogurt",
+      "milk",
+      "turmeric",
+      "ginger"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 402,
+      "protein_g": 32,
+      "fat_g": 10,
+      "carbs_g": 46
+    },
+    "cuisine": "Chinese",
+    "difficulty": "hard",
+    "time": 60,
+    "diet": [
+      "vegan"
+    ]
+  },
+  {
+    "id": "r009",
+    "title": "Recipe 9",
+    "ingredients": [
+      "salt",
+      "carrot",
+      "corn",
+      "olive oil",
+      "lemon",
+      "cheese",
+      "rice",
+      "yogurt"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 286,
+      "protein_g": 35,
+      "fat_g": 7,
+      "carbs_g": 70
+    },
+    "cuisine": "Italian",
+    "difficulty": "medium",
+    "time": 45,
+    "diet": [
+      "vegan"
+    ]
+  },
+  {
+    "id": "r010",
+    "title": "Recipe 10",
+    "ingredients": [
+      "chili powder",
+      "garlic",
+      "carrot",
+      "lemon",
+      "onion",
+      "butter"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 622,
+      "protein_g": 10,
+      "fat_g": 19,
+      "carbs_g": 39
+    },
+    "cuisine": "Thai",
+    "difficulty": "medium",
+    "time": 30,
+    "diet": [
+      "low-carb"
+    ]
+  },
+  {
+    "id": "r011",
+    "title": "Recipe 11",
+    "ingredients": [
+      "cilantro",
+      "salt",
+      "yogurt",
+      "rice",
+      "ginger",
+      "bell pepper"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 299,
+      "protein_g": 29,
+      "fat_g": 5,
+      "carbs_g": 23
+    },
+    "cuisine": "Mediterranean",
+    "difficulty": "hard",
+    "time": 35,
+    "diet": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r012",
+    "title": "Recipe 12",
+    "ingredients": [
+      "mushroom",
+      "garlic",
+      "ginger",
+      "chicken",
+      "butter",
+      "potato",
+      "flour",
+      "cilantro"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 508,
+      "protein_g": 31,
+      "fat_g": 18,
+      "carbs_g": 66
+    },
+    "cuisine": "Mexican",
+    "difficulty": "easy",
+    "time": 30,
+    "diet": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r013",
+    "title": "Recipe 13",
+    "ingredients": [
+      "tofu",
+      "turmeric",
+      "basil",
+      "corn",
+      "yogurt",
+      "tomato",
+      "cumin",
+      "pepper",
+      "pasta"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 228,
+      "protein_g": 8,
+      "fat_g": 20,
+      "carbs_g": 26
+    },
+    "cuisine": "American",
+    "difficulty": "easy",
+    "time": 35,
+    "diet": [
+      "low-carb"
+    ]
+  },
+  {
+    "id": "r014",
+    "title": "Recipe 14",
+    "ingredients": [
+      "bell pepper",
+      "spinach",
+      "tofu",
+      "chicken",
+      "ginger",
+      "garlic"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 297,
+      "protein_g": 9,
+      "fat_g": 23,
+      "carbs_g": 29
+    },
+    "cuisine": "Mexican",
+    "difficulty": "easy",
+    "time": 60,
+    "diet": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r015",
+    "title": "Recipe 15",
+    "ingredients": [
+      "bell pepper",
+      "chili powder",
+      "basil",
+      "onion",
+      "beans",
+      "tomato",
+      "pasta",
+      "spinach",
+      "carrot"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 477,
+      "protein_g": 22,
+      "fat_g": 28,
+      "carbs_g": 45
+    },
+    "cuisine": "Mexican",
+    "difficulty": "medium",
+    "time": 35,
+    "diet": [
+      "vegetarian"
+    ]
+  },
+  {
+    "id": "r016",
+    "title": "Recipe 16",
+    "ingredients": [
+      "ginger",
+      "carrot",
+      "pasta",
+      "chicken",
+      "butter",
+      "cumin",
+      "egg",
+      "yogurt"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 491,
+      "protein_g": 30,
+      "fat_g": 7,
+      "carbs_g": 58
+    },
+    "cuisine": "Chinese",
+    "difficulty": "hard",
+    "time": 25,
+    "diet": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  {
+    "id": "r017",
+    "title": "Recipe 17",
+    "ingredients": [
+      "yogurt",
+      "turmeric",
+      "tofu",
+      "garlic",
+      "chicken",
+      "egg",
+      "spinach"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 381,
+      "protein_g": 22,
+      "fat_g": 10,
+      "carbs_g": 60
+    },
+    "cuisine": "American",
+    "difficulty": "hard",
+    "time": 35,
+    "diet": []
+  },
+  {
+    "id": "r018",
+    "title": "Recipe 18",
+    "ingredients": [
+      "corn",
+      "pepper",
+      "tomato",
+      "flour",
+      "yogurt",
+      "bell pepper",
+      "cheese"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 482,
+      "protein_g": 21,
+      "fat_g": 14,
+      "carbs_g": 59
+    },
+    "cuisine": "Chinese",
+    "difficulty": "hard",
+    "time": 60,
+    "diet": [
+      "vegetarian"
+    ]
+  },
+  {
+    "id": "r019",
+    "title": "Recipe 19",
+    "ingredients": [
+      "garlic",
+      "yogurt",
+      "lemon",
+      "milk",
+      "ginger",
+      "pepper",
+      "mushroom",
+      "egg"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 340,
+      "protein_g": 12,
+      "fat_g": 5,
+      "carbs_g": 39
+    },
+    "cuisine": "Mediterranean",
+    "difficulty": "hard",
+    "time": 30,
+    "diet": []
+  },
+  {
+    "id": "r020",
+    "title": "Recipe 20",
+    "ingredients": [
+      "yogurt",
+      "garlic",
+      "spinach",
+      "lemon",
+      "turmeric",
+      "tofu",
+      "tomato",
+      "flour"
+    ],
+    "steps": [
+      "Prep ingredients (wash, chop as needed).",
+      "Heat pan and add aromatics.",
+      "Add main ingredients and cook until done.",
+      "Season to taste and finish with herbs.",
+      "Serve warm."
+    ],
+    "nutrition": {
+      "calories": 244,
+      "protein_g": 21,
+      "fat_g": 6,
+      "carbs_g": 63
+    },
+    "cuisine": "American",
+    "difficulty": "medium",
+    "time": 30,
+    "diet": [
+      "low-carb"
+    ]
+  }
+]
